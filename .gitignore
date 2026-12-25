@@ -1,0 +1,30 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Unity scene recovery files
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# Large videos (linked from the README)
+/Video/*.mp4
+
+# System files
+.DS_Store
+Thumbs.db
