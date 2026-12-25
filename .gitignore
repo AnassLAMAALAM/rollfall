@@ -22,8 +22,8 @@
 *.slnx
 *.user
 
-# Large videos (linked from the README)
-/Video/*.mp4
+# Local videos (the README links to YouTube)
+/Video/
 
 # System files
 .DS_Store
